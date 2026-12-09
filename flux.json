@@ -7,7 +7,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/lynicis/flux/releases/download/v0.1.4/flux-0.1.4-x86_64-pc-windows-msvc.zip",
-      "hash": "550e7ff90b7d77bdc737e840ccdea2a96e29357c7f7a6d55ed5796a1b1b6f1da"
+      "hash": "3f33fe2edff3f655e6c659e7eade7582b07aa8aef99eedbee6d15f6605351438"
     }
   },
   "bin": "flux.exe",
