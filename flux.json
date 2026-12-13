@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A native Flutter package manager and script runner",
   "homepage": "https://github.com/lynicis/flux",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lynicis/flux/releases/download/v0.2.0/flux-0.2.0-x86_64-pc-windows-msvc.zip",
-      "hash": "405820baa1cda042002b041ec242856cc09b28c02517704c15e06b0fa1d6de4d"
+      "url": "https://github.com/lynicis/flux/releases/download/v0.2.1/flux-0.2.1-x86_64-pc-windows-msvc.zip",
+      "hash": "33b922cac11e8637174cff3131418b8e885cccd1e7a539e6cde7bb73d4924b9c"
     }
   },
   "bin": "flux.exe",
