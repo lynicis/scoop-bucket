@@ -1,12 +1,12 @@
 {
-    "version": "0.10.4",
+    "version": "0.10.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lynicis/actup/releases/download/v0.10.4/actup_0.10.4_windows_x86_64.zip",
+            "url": "https://github.com/lynicis/actup/releases/download/v0.10.5/actup_0.10.5_windows_x86_64.zip",
             "bin": [
                 "actup.exe"
             ],
-            "hash": "d61d790f052f3a6834f12e3f6c161e98f41684424b6c0202d911e9dd403641c1"
+            "hash": "15f499c4113a71bacc8f06f3a04d07a340fbae95a9c1e33316940b49474895ec"
         }
     },
     "homepage": "https://github.com/lynicis/actup",
