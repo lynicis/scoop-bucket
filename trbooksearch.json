@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/lynicis/trbooksearch/releases/download/v2.0.0/trbooksearch_2.0.0_windows_amd64.zip",
+      "hash": "2d3eb2e902b3b671e6bf1074a5a40cf1ee6addb3affb32537cc3323294330e07"
+    },
+    "arm64": {
+      "url": "https://github.com/lynicis/trbooksearch/releases/download/v2.0.0/trbooksearch_2.0.0_windows_arm64.zip",
+      "hash": "55ce386358519fc026de2139d40c56d363ad39beb51706abc01ff1d45fed212a"
+    }
+  },
+  "homepage": "https://github.com/lynicis/trbooksearch",
+  "license": "MIT",
+  "description": "Search and compare Turkish book listings from the terminal",
+  "bin": [
+    "trbooksearch.exe"
+  ]
+}
