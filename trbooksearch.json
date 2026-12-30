@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/lynicis/trbooksearch/releases/download/v2.0.0/trbooksearch_2.0.0_windows_amd64.zip",
-      "hash": "2d3eb2e902b3b671e6bf1074a5a40cf1ee6addb3affb32537cc3323294330e07"
+      "url": "https://github.com/lynicis/trbooksearch/releases/download/v2.0.1/trbooksearch_2.0.1_windows_amd64.zip",
+      "hash": "fa556eb0954442078aa8d1b2e69d6150111f15d7cd3b8e9f1963d5d63a2bc200"
     },
     "arm64": {
-      "url": "https://github.com/lynicis/trbooksearch/releases/download/v2.0.0/trbooksearch_2.0.0_windows_arm64.zip",
-      "hash": "55ce386358519fc026de2139d40c56d363ad39beb51706abc01ff1d45fed212a"
+      "url": "https://github.com/lynicis/trbooksearch/releases/download/v2.0.1/trbooksearch_2.0.1_windows_arm64.zip",
+      "hash": "08782953c5aa87b8dd258510619adc1d76a222676fb5ad11a1d4b6708f1e865f"
     }
   },
   "homepage": "https://github.com/lynicis/trbooksearch",
